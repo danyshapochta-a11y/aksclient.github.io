@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="sky" cx="46%" cy="14%" r="92%">
+      <stop offset="0%" stop-color="#172a44"/>
+      <stop offset="38%" stop-color="#0d1828"/>
+      <stop offset="75%" stop-color="#070c15"/>
+      <stop offset="100%" stop-color="#04060b"/>
+    </radialGradient>
+    <radialGradient id="milky" cx="42%" cy="6%" r="55%">
+      <stop offset="0%" stop-color="#4a5d94" stop-opacity=".42"/>
+      <stop offset="45%" stop-color="#2b3d73" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonHalo" cx="32%" cy="16%" r="20%">
+      <stop offset="0%" stop-color="#9fb8ff" stop-opacity=".22"/>
+      <stop offset="60%" stop-color="#5b76c9" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lamp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3c4" stop-opacity="1"/>
+      <stop offset="16%" stop-color="#ffd27a" stop-opacity=".8"/>
+      <stop offset="42%" stop-color="#ff9f38" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#ff8c1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="groundGlow" cx="68%" cy="88%" r="45%">
+      <stop offset="0%" stop-color="#ffae42" stop-opacity=".2"/>
+      <stop offset="55%" stop-color="#3b5a2a" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#060806"/>
+      <stop offset="38%" stop-color="#1c1812"/>
+      <stop offset="65%" stop-color="#241d15"/>
+      <stop offset="100%" stop-color="#070907"/>
+    </linearGradient>
+    <linearGradient id="branch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#231c13"/>
+      <stop offset="100%" stop-color="#080a08"/>
+    </linearGradient>
+    <radialGradient id="crown" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2c4b25"/>
+      <stop offset="55%" stop-color="#152916"/>
+      <stop offset="100%" stop-color="#08120b"/>
+    </radialGradient>
+    <linearGradient id="leftFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#04060b" stop-opacity=".96"/>
+      <stop offset="38%" stop-color="#04060b" stop-opacity=".72"/>
+      <stop offset="68%" stop-color="#04060b" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#04060b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04060b" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#04060b" stop-opacity=".1"/>
+      <stop offset="100%" stop-color="#04060b" stop-opacity=".98"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="mist"><feGaussianBlur stdDeviation="34"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+
+  <!-- Небо и Млечный путь -->
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <rect width="1920" height="1080" fill="url(#moonHalo)"/>
+  <ellipse cx="780" cy="120" rx="760" ry="260" fill="url(#milky)" transform="rotate(-12 780 120)" filter="url(#mist)"/>
+  <ellipse cx="860" cy="80" rx="520" ry="90" fill="#6b7ec9" opacity=".06" transform="rotate(-12 860 80)" filter="url(#mist)"/>
+
+  <!-- Звёзды -->
+  <g fill="#e6efff">
+    <circle cx="94" cy="82" r="1.1" opacity=".7"/><circle cx="212" cy="148" r="1.5" opacity=".85"/>
+    <circle cx="326" cy="66" r="1" opacity=".6"/><circle cx="418" cy="196" r="1.3" opacity=".8"/>
+    <circle cx="512" cy="98" r="1.8" opacity=".9"/><circle cx="605" cy="162" r="1" opacity=".55"/>
+    <circle cx="698" cy="58" r="1.4" opacity=".8"/><circle cx="782" cy="210" r="1.1" opacity=".65"/>
+    <circle cx="874" cy="124" r="1.9" opacity=".95"/><circle cx="962" cy="74" r="1" opacity=".6"/>
+    <circle cx="1054" cy="186" r="1.3" opacity=".8"/><circle cx="1146" cy="96" r="1.1" opacity=".7"/>
+    <circle cx="1248" cy="152" r="1.6" opacity=".85"/><circle cx="1340" cy="62" r="1" opacity=".6"/>
+    <circle cx="1438" cy="198" r="1.2" opacity=".7"/><circle cx="1540" cy="110" r="1.5" opacity=".8"/>
+    <circle cx="1660" cy="164" r="1" opacity=".55"/><circle cx="1780" cy="88" r="1.3" opacity=".75"/>
+    <circle cx="270" cy="270" r=".9" opacity=".5"/><circle cx="560" cy="290" r="1" opacity=".45"/>
+    <circle cx="740" cy="260" r="1.1" opacity=".55"/><circle cx="1010" cy="280" r=".9" opacity=".45"/>
+    <circle cx="1310" cy="270" r="1" opacity=".5"/><circle cx="1590" cy="250" r="1.1" opacity=".5"/>
+    <circle cx="450" cy="44" r=".9" opacity=".5"/><circle cx="920" cy="240" r="1" opacity=".5"/>
+    <circle cx="1100" cy="40" r="1.2" opacity=".65"/><circle cx="1470" cy="42" r=".9" opacity=".5"/>
+  </g>
+
+  <!-- Дальний хвойный лес -->
+  <g fill="#070d0d" opacity=".85">
+    <path d="M0 1080V720l55-130 55 130 40-190 48 190 62-140 58 140 50-210 55 210 65-150 60 150 55-180 60 180 60-130 55 130 65-220 60 220 55-160 60 160 60-190 58 190 55-140 60 140 60-200 55 200 60-150 60 150 55-170 60 170 55-130 60 130 55-190 60 190 60-140 55 140 60-210 60 210 55-155 60 155 55-180 60 180V1080z"/>
+  </g>
+  <path d="M0 860 Q480 820 960 850 T1920 830 V1080 H0Z" fill="#08100e" opacity=".75" filter="url(#mist)"/>
+
+  <!-- Главное дерево -->
+  <g>
+    <!-- ствол с корнями -->
+    <path d="M1420 1080 C1400 900 1388 720 1380 540 C1372 380 1350 260 1300 160 L1360 150 C1410 250 1435 370 1445 540 C1455 720 1480 900 1535 1080 Z" fill="url(#trunk)"/>
+    <path d="M1425 980 C1370 990 1310 1030 1260 1080 L1340 1080 C1380 1040 1410 1020 1440 1010Z" fill="url(#trunk)"/>
+    <path d="M1470 1000 C1530 1010 1590 1045 1650 1080 L1560 1080 C1525 1045 1495 1025 1460 1015Z" fill="url(#trunk)"/>
+
+    <!-- толстые ветви -->
+    <path d="M1395 500 C1300 455 1190 430 1070 445 L1070 472 C1190 460 1295 480 1390 530Z" fill="url(#branch)"/>
+    <path d="M1430 400 C1520 350 1630 330 1760 350 L1755 380 C1630 360 1525 380 1435 430Z" fill="url(#branch)"/>
+    <path d="M1390 660 C1270 620 1150 620 1040 660 L1045 688 C1160 650 1275 650 1395 690Z" fill="url(#branch)"/>
+    <path d="M1440 610 C1540 570 1660 570 1780 610 L1775 636 C1660 600 1545 600 1445 640Z" fill="url(#branch)"/>
+    <path d="M1360 300 C1290 260 1210 245 1120 255 L1125 278 C1210 270 1285 285 1355 325Z" fill="url(#branch)"/>
+
+    <!-- крона: многослойные облака листвы -->
+    <g fill="url(#crown)">
+      <ellipse cx="1330" cy="150" rx="300" ry="150"/>
+      <ellipse cx="1620" cy="190" rx="260" ry="135"/>
+      <ellipse cx="1090" cy="220" rx="230" ry="115"/>
+      <ellipse cx="1440" cy="275" rx="320" ry="135"/>
+      <ellipse cx="1760" cy="300" rx="200" ry="110"/>
+      <ellipse cx="1180" cy="390" rx="220" ry="100"/>
+      <ellipse cx="1560" cy="410" rx="240" ry="105"/>
+      <ellipse cx="1000" cy="480" rx="180" ry="80"/>
+      <ellipse cx="1360" cy="510" rx="250" ry="95"/>
+      <ellipse cx="1720" cy="490" rx="190" ry="85"/>
+    </g>
+    <!-- подсветка листвы фонарями -->
+    <g fill="#5b7c3a" opacity=".22" filter="url(#soft)">
+      <ellipse cx="1220" cy="130" rx="170" ry="60"/>
+      <ellipse cx="1600" cy="180" rx="150" ry="55"/>
+      <ellipse cx="1420" cy="260" rx="180" ry="65"/>
+      <ellipse cx="1110" cy="390" rx="120" ry="45"/>
+      <ellipse cx="1700" cy="450" rx="120" ry="45"/>
+    </g>
+    <!-- мелкие листовые блики -->
+    <g fill="#436130" opacity=".28">
+      <circle cx="1260" cy="120" r="14"/><circle cx="1310" cy="100" r="10"/>
+      <circle cx="1540" cy="160" r="12"/><circle cx="1600" cy="140" r="9"/>
+      <circle cx="1140" cy="230" r="11"/><circle cx="1470" cy="240" r="13"/>
+      <circle cx="1660" cy="280" r="10"/><circle cx="1210" cy="370" r="11"/>
+    </g>
+  </g>
+
+  <!-- Фонари на цепях -->
+  <g stroke="#7c6136" stroke-width="2" fill="none" opacity=".9">
+    <path d="M1255 180 V300"/><path d="M1085 280 V420"/><path d="M1620 210 V350"/>
+    <path d="M1430 340 V470"/><path d="M1020 440 V560"/><path d="M1740 380 V510"/>
+    <path d="M1180 540 V640"/><path d="M1540 550 V660"/>
+  </g>
+  <g>
+    <g transform="translate(1255,320)"><circle r="95" fill="url(#lamp)" opacity=".85"/><rect x="-11" y="-16" width="22" height="30" rx="3" fill="#ffc65e"/><rect x="-8" y="-13" width="16" height="24" rx="2" fill="#fff6cf"/><path d="M-13 -16h26M-13 14h26" stroke="#6b532b" stroke-width="3"/></g>
+    <g transform="translate(1085,440)"><circle r="80" fill="url(#lamp)" opacity=".75"/><rect x="-10" y="-14" width="20" height="28" rx="3" fill="#ffc65e"/><rect x="-7" y="-11" width="14" height="22" rx="2" fill="#fff6cf"/></g>
+    <g transform="translate(1620,370)"><circle r="100" fill="url(#lamp)" opacity=".9"/><rect x="-11" y="-16" width="22" height="30" rx="3" fill="#ffc65e"/><rect x="-8" y="-13" width="16" height="24" rx="2" fill="#fff6cf"/></g>
+    <g transform="translate(1430,490)"><circle r="74" fill="url(#lamp)" opacity=".7"/><rect x="-9" y="-13" width="18" height="26" rx="3" fill="#ffc65e"/><rect x="-7" y="-10" width="14" height="20" rx="2" fill="#fff6cf"/></g>
+    <g transform="translate(1020,580)"><circle r="62" fill="url(#lamp)" opacity=".6"/><rect x="-8" y="-11" width="16" height="22" rx="2" fill="#ffd06b"/><rect x="-6" y="-9" width="12" height="18" rx="2" fill="#fff2c0"/></g>
+    <g transform="translate(1740,530)"><circle r="72" fill="url(#lamp)" opacity=".7"/><rect x="-9" y="-13" width="18" height="26" rx="3" fill="#ffc65e"/><rect x="-7" y="-10" width="14" height="20" rx="2" fill="#fff6cf"/></g>
+    <g transform="translate(1180,660)"><circle r="54" fill="url(#lamp)" opacity=".55"/><rect x="-7" y="-10" width="14" height="20" rx="2" fill="#ffd06b"/></g>
+    <g transform="translate(1540,680)"><circle r="58" fill="url(#lamp)" opacity=".6"/><rect x="-8" y="-11" width="16" height="22" rx="2" fill="#ffd06b"/></g>
+  </g>
+
+  <!-- Земля и отблеск фонарей -->
+  <rect y="900" width="1920" height="180" fill="url(#groundGlow)"/>
+  <path d="M0 950 Q500 920 1000 955 T1920 940 V1080 H0Z" fill="#060a08"/>
+
+  <!-- Затемнение слева под текст + низ -->
+  <rect width="1920" height="1080" fill="url(#leftFade)"/>
+  <rect width="1920" height="1080" fill="url(#bottomFade)"/>
+</svg>
