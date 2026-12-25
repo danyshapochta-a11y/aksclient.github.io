@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AksDLC — официальный сайт</title>
+  <meta name="description" content="AksDLC — приватный Minecraft клиент. Скачать лаунчер, личный кабинет, ключи доступа." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="hero-bg"></div>
+  <div class="hero-shade"></div>
+
+  <!-- Шапка-пилюля -->
+  <header class="header" id="header">
+    <div class="header-pill">
+      <a class="brand" href="#home" data-nav>
+        <span class="brand-mark">A</span>
+        <span class="brand-text">Aks<span>DLC</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#home" data-nav class="nav-link active">🏠 Главная</a>
+        <a href="#shop" data-nav class="nav-link">🔒 Купить</a>
+        <a href="#contacts" data-nav class="nav-link">💬 Контакты</a>
+        <a href="#cabinet" data-nav class="nav-link" id="nav-cabinet" hidden>👤 Кабинет</a>
+        <a href="#admin" data-nav class="nav-link" id="nav-admin" hidden>⚙ Админ</a>
+      </nav>
+      <div class="header-actions">
+        <span class="lang-pill">🇷🇺 RU</span>
+        <button class="theme-btn" id="theme-btn" title="Сменить тему">☀</button>
+        <button class="btn btn-primary btn-sm" id="btn-auth">Войти</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ГЛАВНАЯ -->
+    <section id="home" class="section active">
+      <div class="container hero">
+        <div class="hero-content">
+          <div class="hero-kicker"><span class="kicker-dot"></span> ПРИВАТНЫЙ КЛИЕНТ · 1.21.11</div>
+          <h1 class="hero-title">Наслаждайся игрой<br />вместе с <span>AksDLC</span></h1>
+          <p class="hero-sub">Клиент для Minecraft с гибкой настройкой, высоким FPS и поддержкой, которая отвечает в любое время.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#shop" data-nav>Купить доступ</a>
+            <a class="btn btn-dark btn-lg" href="https://github.com/danyshapochta-a11y/launcher/releases/download/da/AksDLC.exe" download>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v3h16v-3"/></svg>
+              Скачать лаунчер
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div><b>30 / 90 / forever</b><span>периоды</span></div>
+            <i></i>
+            <div><b>UID 0, 1, 2…</b><span>персональный номер</span></div>
+            <i></i>
+            <div><b>@aksdlc</b><span>поддержка</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container features" id="contacts">
+        <div class="feature">
+          <div class="feature-icon">◈</div>
+          <h3>Личный кабинет</h3>
+          <p>Аватар, никнейм, порядковый UID, статус подписки и промокоды — всё в одном месте.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">⚿</div>
+          <h3>Ключи доступа</h3>
+          <p>Периоды 30 дней, 90 дней и forever. Ключ привязывается к вашему UID.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">↧</div>
+          <h3>Лаунчер с сайта</h3>
+          <p>Прямое скачивание <b>AksDLC.exe</b> при активной подписке.</p>
+        </div>
+        <a class="feature feature-link" href="https://t.me/aksdlc" target="_blank" rel="noopener">
+          <div class="feature-icon">✈</div>
+          <h3>Поддержка</h3>
+          <p>Любой вопрос — напрямую в Telegram <b>@aksdlc</b>. Отвечаем быстро.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ЛИЧНЫЙ КАБИНЕТ -->
+    <section id="cabinet" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Личный кабинет</h2>
+          <p>Ваш профиль, подписка и ключи</p>
+        </div>
+        <div id="cabinet-guest" class="panel center-panel">
+          <div class="big-icon">◎</div>
+          <h3>Вы не вошли</h3>
+          <p>Создайте аккаунт по никнейму, чтобы получить свой UID и доступ к кабинету.</p>
+          <button class="btn btn-primary" id="btn-auth-2">Войти / Создать аккаунт</button>
+        </div>
+        <div id="cabinet-content" hidden>
+          <div class="cabinet-grid">
+            <div class="panel profile-panel">
+              <div class="profile-top">
+                <div class="avatar-wrap">
+                  <div class="avatar" id="profile-avatar">A</div>
+                  <label class="avatar-edit" title="Изменить аватар">✎
+                    <input type="file" id="avatar-input" accept="image/*" hidden />
+                  </label>
+                </div>
+                <div class="profile-info">
+                  <div class="profile-name-row">
+                    <h3 id="profile-name">—</h3>
+                    <span class="pill pill-media" id="profile-media" hidden>MEDIA</span>
+                    <span class="pill pill-banned" id="profile-banned" hidden>BANNED</span>
+                  </div>
+                  <div class="uid-row">UID: <code id="profile-uid">—</code> <button class="icon-btn" id="copy-uid" title="Скопировать UID">⧉</button></div>
+                  <div class="profile-date">Регистрация: <span id="profile-created">—</span></div>
+                </div>
+              </div>
+              <div class="profile-stats">
+                <div class="stat"><span>Подписка</span><strong id="profile-sub">Нет</strong></div>
+                <div class="stat"><span>Ключей</span><strong id="profile-keys-count">0</strong></div>
+                <div class="stat"><span>Статус</span><strong id="profile-status">Активен</strong></div>
+              </div>
+              <div class="promo-box">
+                <label for="promo-input">Промокод или ключ</label>
+                <div class="promo-row">
+                  <input type="text" id="promo-input" placeholder="Введите промокод" autocomplete="off" />
+                  <button class="btn btn-primary btn-sm" id="promo-apply">Активировать</button>
+                </div>
+                <div class="promo-msg" id="promo-msg"></div>
+              </div>
+            </div>
+
+            <div class="panel keys-panel">
+              <div class="panel-title">Мои ключи</div>
+              <div id="my-keys" class="keys-list"></div>
+              <div class="panel-title" style="margin-top:22px">История промокодов</div>
+              <div id="my-promos" class="promo-history"></div>
+            </div>
+          </div>
+          <div class="cabinet-actions">
+            <a class="btn btn-primary" href="#shop" data-nav>Продлить / Купить доступ</a>
+            <a class="btn btn-dark" href="https://github.com/danyshapochta-a11y/launcher/releases/download/da/AksDLC.exe" download>Скачать лаунчер</a>
+            <a class="btn btn-ghost" href="https://t.me/aksdlc" target="_blank" rel="noopener">Поддержка @aksdlc</a>
+            <button class="btn btn-danger-ghost" id="btn-logout">Выйти</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОКУПКА -->
+    <section id="shop" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Купить доступ</h2>
+          <p>Выберите период и оплатите через продавца</p>
+        </div>
+        <div class="shop-grid">
+          <div class="panel">
+            <div class="panel-title">1. Период подписки</div>
+            <div class="plans" id="plans">
+              <button class="plan selected" data-days="30"><span class="plan-name">30 дней</span><span class="plan-price">100 ₽</span></button>
+              <button class="plan" data-days="90"><span class="plan-name">90 дней</span><span class="plan-price">250 ₽</span><span class="plan-badge">выгодно</span></button>
+              <button class="plan" data-days="forever"><span class="plan-name">forever</span><span class="plan-price">400 ₽</span></button>
+            </div>
+
+            <div class="panel-title" style="margin-top:24px">2. Способ оплаты</div>
+            <div class="payments">
+              <button class="pay-method disabled" disabled>
+                <span class="pay-icon">₿</span>
+                <span><strong>Крипто-бот @send</strong><small>Недоступно</small></span>
+                <span class="pay-soon">скоро</span>
+              </button>
+              <button class="pay-method selected" data-method="seller">
+                <span class="pay-icon">✈</span>
+                <span><strong>Seller</strong><small>@zefirrIJE</small></span>
+              </button>
+            </div>
+            <div class="pay-note" id="pay-note">Откроется чат с продавцом @zefirrIJE. Отправьте UID и выбранный период — ключ выдаст администратор.</div>
+            <button class="btn btn-primary btn-lg btn-block" id="btn-buy">Оплатить</button>
+          </div>
+
+          <div class="panel order-panel">
+            <div class="panel-title">Ваш заказ</div>
+            <div class="order-row"><span>Аккаунт</span><strong id="order-user">не выбран</strong></div>
+            <div class="order-row"><span>UID</span><strong id="order-uid">—</strong></div>
+            <div class="order-row"><span>Период</span><strong id="order-period">30 дней</strong></div>
+            <div class="order-row"><span>Способ</span><strong id="order-method">Seller @zefirrIJE</strong></div>
+            <div class="order-row total"><span>Итого</span><strong id="order-price">100 ₽</strong></div>
+            <div class="order-hint">После оплаты администратор активирует подписку по вашему UID или выдаст ключ в личный кабинет. Вопросы: <a href="https://t.me/aksdlc" target="_blank" rel="noopener">@aksdlc</a>.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- АДМИН ПАНЕЛЬ -->
+    <section id="admin" class="section" hidden>
+      <div class="container">
+        <div class="section-head">
+          <h2>Админ-панель</h2>
+          <p>Доступ только для Zefirrcoder</p>
+        </div>
+        <div id="admin-denied" class="panel center-panel" hidden>
+          <div class="big-icon">⛔</div>
+          <h3>Доступ запрещён</h3>
+          <p>Эта панель доступна только владельцу проекта <b>Zefirrcoder</b>.</p>
+        </div>
+        <div id="admin-content" hidden>
+          <div class="panel admin-toolbar">
+            <div class="panel-title">Генерация ключа</div>
+            <div class="admin-controls">
+              <select id="admin-key-days">
+                <option value="30">30 дней</option>
+                <option value="90">90 дней</option>
+                <option value="forever">forever</option>
+              </select>
+              <select id="admin-key-target">
+                <option value="">Общий ключ (не привязан)</option>
+              </select>
+              <button class="btn btn-primary" id="admin-gen-key">Сгенерировать</button>
+            </div>
+            <div class="generated-key" id="generated-key" hidden></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title">База аккаунтов <span class="count-badge" id="admin-count">0</span></div>
+            <div class="table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr><th>Никнейм</th><th>UID</th><th>Подписка</th><th>Медиа</th><th>Действия</th></tr>
+                </thead>
+                <tbody id="admin-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title">Выданные ключи</div>
+            <div class="table-wrap">
+              <table class="admin-table">
+                <thead><tr><th>Ключ</th><th>Период</th><th>Владелец</th><th>Статус</th></tr></thead>
+                <tbody id="admin-keys-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Кнопка поддержки -->
+  <a class="support-fab" href="https://t.me/aksdlc" target="_blank" rel="noopener" title="Поддержка @aksdlc">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M21.9 4.3L18.7 19.4c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.5.5-.9.5l.3-4.6L17.4 7c.4-.4-.1-.6-.6-.2L6.9 13.8l-4.4-1.4c-1-.3-1-1 .2-1.5L20.5 3.5c.9-.3 1.7.2 1.4.8z"/></svg>
+    <span>@aksdlc</span>
+  </a>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 AksDLC · Не является официальным продуктом Mojang</span>
+      <a href="https://t.me/aksdlc" target="_blank" rel="noopener">Поддержка: @aksdlc</a>
+    </div>
+  </footer>
+
+  <!-- Модалка входа / регистрации -->
+  <div class="modal" id="auth-modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card">
+      <button class="modal-close" data-close>×</button>
+      <div class="modal-logo">A</div>
+      <h3 id="auth-title">Добро пожаловать</h3>
+      <p id="auth-hint">Войдите в аккаунт или создайте новый.</p>
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-tab="login">Войти</button>
+        <button type="button" class="auth-tab" data-tab="register">Регистрация</button>
+      </div>
+      <form id="auth-form">
+        <label for="auth-name">Никнейм</label>
+        <input type="text" id="auth-name" placeholder="Ваш никнейм" maxlength="24" required autocomplete="username" />
+        <label for="auth-pass" style="margin-top:12px">Пароль</label>
+        <div class="pass-wrap">
+          <input type="password" id="auth-pass" placeholder="Минимум 4 символа" required autocomplete="current-password" />
+          <button type="button" class="pass-toggle" id="pass-toggle" title="Показать пароль">👁</button>
+        </div>
+        <div class="auth-error" id="auth-error"></div>
+        <button class="btn btn-primary btn-block" type="submit" id="auth-submit">Войти</button>
+      </form>
+      <div class="modal-foot">Пароль хранится в виде хеша SHA-256 · данные только в вашем браузере</div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
