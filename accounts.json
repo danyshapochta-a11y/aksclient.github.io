@@ -1,0 +1,15 @@
+{
+  "accounts": [
+    {
+      "name": "Zefirrcoder",
+      "uid": "0",
+      "active": true,
+      "banned": false,
+      "sub": "forever",
+      "subUntil": null,
+      "media": true,
+      "salt": "aksdemo1",
+      "passHash": "e4ff3b1aa56021e6f64ba9dbf3cc55a70ee4f4e75b64ab8411fd170398adb37d"
+    }
+  ]
+}

@@ -1,3 +1,11 @@
 {
-  "accounts": []
+  "accounts": [
+    {
+      "name": "Zefirrcoder",
+      "uid": "0",
+      "active": true,
+      "sub": "forever",
+      "media": true
+    }
+  ]
 }
